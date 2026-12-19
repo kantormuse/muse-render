@@ -1,0 +1,31 @@
+[Script Info]
+Title: sentence captions
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sentence,DejaVu Sans,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,4,2,2,60,60,300,1
+Style: CTA,DejaVu Sans,62,&H0000CCFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,5,3,2,60,60,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.24,Sentence,,0,0,0,,Kucingmu mendengkur saat dielus.
+Dialogue: 0,0:00:02.56,0:00:06.64,Sentence,,0,0,0,,Tapi tahukah kamu, kucing juga mendengkur saat ia ketakutan?
+Dialogue: 0,0:00:07.26,0:00:13.84,Sentence,,0,0,0,,Dengkur itu kerja otot laring yang membuka dan menutup celah suara dua puluh lima sampai lima puluh kali per detik.
+Dialogue: 0,0:00:14.28,0:00:15.90,Sentence,,0,0,0,,Sinyalnya datang dari otak,
+Dialogue: 0,0:00:15.90,0:00:21.64,Sentence,,0,0,0,,dan suaranya tidak berhenti — kucing mendengkur saat menarik napas maupun menghembuskannya.
+Dialogue: 0,0:00:22.30,0:00:25.42,Sentence,,0,0,0,,Frekuensinya sangat rendah, sekitar dua puluh lima hertz,
+Dialogue: 0,0:00:25.78,0:00:28.02,Sentence,,0,0,0,,nyaris di batas bawah pendengaran manusia.
+Dialogue: 0,0:00:28.02,0:00:32.42,Sentence,,0,0,0,,Dan ini yang mengejutkan: kucing juga mendengkur saat sakit,
+Dialogue: 0,0:00:32.64,0:00:36.04,Sentence,,0,0,0,,stres, atau terluka — itu caranya menenangkan diri.
+Dialogue: 0,0:00:36.50,0:00:39.56,Sentence,,0,0,0,,Para peneliti menduga getaran itu membantu penyembuhan,
+Dialogue: 0,0:00:39.98,0:00:44.78,Sentence,,0,0,0,,karena frekuensi dua puluh lima sampai lima puluh hertz juga merangsang pertumbuhan tulang.
+Dialogue: 0,0:00:45.28,0:00:50.78,Sentence,,0,0,0,,Bahkan anak kucing yang baru lahir mendengkur untuk memberi tahu induknya: aku baik-baik saja,
+Dialogue: 0,0:00:51.18,0:00:51.88,Sentence,,0,0,0,,aku di sini.
+Dialogue: 0,0:00:51.88,0:00:56.18,Sentence,,0,0,0,,Jadi, dengkur bukan sekadar tanda senang — itu bahasa,
+Dialogue: 0,0:00:56.44,0:00:58.66,Sentence,,0,0,0,,penenang, dan mungkin juga obatnya sendiri.
+Dialogue: 0,0:00:59.20,0:01:00.04,Sentence,,0,0,0,,Eh, kok gitu?
+Dialogue: 0,0:00:57.04,0:01:00.04,CTA,,0,0,0,,Follow untuk fakta lainnya
