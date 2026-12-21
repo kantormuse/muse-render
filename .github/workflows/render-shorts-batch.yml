@@ -1,0 +1,71 @@
+name: render-shorts-batch
+
+# Render BATCH Shorts 9:16 di GitHub Actions (ubuntu-latest).
+# Satu dispatch merender beberapa Shorts sekaligus (matrix paralel).
+# Tiap job = folder test/<nama>/ berisi audio/, images/, build-config.json,
+# <nama>.words.json + <nama>.ass — kontrak sama seperti test/shorts13/.
+# Hasil tiap job diunggah sebagai artifact video-<nama> (retensi 7 hari).
+# Repo ini PUBLIC — menit Actions tidak dibatasi.
+
+on:
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "Daftar job dipisah koma, misal: shorts14,shorts15"
+        required: true
+        type: string
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs:
+      joblist: ${{ steps.split.outputs.joblist }}
+    steps:
+      - id: split
+        run: |
+          LIST=$(echo '${{ inputs.jobs }}' | tr ',' '\n' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' | grep -v '^$' | jq -R . | jq -s -c .)
+          echo "joblist=$LIST" >> $GITHUB_OUTPUT
+          echo "jobs: $LIST"
+
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        job: ${{ fromJson(needs.prep.outputs.joblist) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core && ffmpeg -version | head -1 && ffprobe -version | head -1
+
+      - name: Info runner
+        run: |
+          echo "--- runner ---"
+          nproc; free -h | head -2; df -h / | tail -1
+          echo "--- fonts ---"
+          fc-list | grep -i "dejavu sans" | head -3 || echo "DejaVu tidak ditemukan"
+          python3 -c "import PIL; print('Pillow', PIL.__version__)" || pip install pillow
+
+      - name: Build
+        run: |
+          echo "BUILD_START=$(date -u +%s)" >> $GITHUB_ENV
+          python3 build_shorts.py --config test/${{ matrix.job }}/build-config.json
+          echo "BUILD_END=$(date -u +%s)" >> $GITHUB_ENV
+
+      - name: Verify + timing
+        run: |
+          echo "build_seconds=$((BUILD_END - BUILD_START))"
+          ls -la test/${{ matrix.job }}/out/
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 test/${{ matrix.job }}/out/video-*.mp4
+          ffmpeg -i test/${{ matrix.job }}/out/video-*.mp4 -af volumedetect -vn -sn -dn -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ matrix.job }}
+          path: test/${{ matrix.job }}/out/video-*.mp4
+          if-no-files-found: error
+          retention-days: 7
