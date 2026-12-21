@@ -161,7 +161,7 @@ def main():
         t0, t1 = segs[cs]["start"], segs[cs]["start"] + 1.6
         fc.append(f"[{prev}]drawtext=fontfile={FONT}:text='{card['text']}':fontsize=64:"
                   f"fontcolor=#FACC15:borderw=4:bordercolor=black:box=1:boxcolor=black@0.55:"
-                  f"boxborderw=20:x=(w-text_w)/2:y=h*0.10:enable='between(t,{t0},{t1})'[card{k}]")
+                  f"boxborderw=20:x=(w-text_w)/2:y=30:enable='between(t,{t0},{t1})'[card{k}]")
         prev = f"card{k}"
     fc.append(f"[{prev}]subtitles={ROOT}/{cfg['ass_final']}:fontsdir=/usr/share/fonts[vout]")
 
