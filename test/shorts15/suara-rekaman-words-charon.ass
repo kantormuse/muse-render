@@ -1,0 +1,35 @@
+[Script Info]
+Title: sentence captions
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sentence,DejaVu Sans,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,4,2,2,60,60,300,1
+Style: CTA,DejaVu Sans,62,&H0000CCFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,5,3,2,60,60,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.22,Sentence,,0,0,0,,Pernah dengar rekaman suaramu sendiri dan berpikir: itu bukan aku?
+Dialogue: 0,0:00:04.84,0:00:05.60,Sentence,,0,0,0,,Kamu tidak sendiri.
+Dialogue: 0,0:00:06.58,0:00:07.48,Sentence,,0,0,0,,Saat kamu bicara,
+Dialogue: 0,0:00:07.84,0:00:11.14,Sentence,,0,0,0,,suaramu sampai ke telingamu lewat dua jalan: lewat udara,
+Dialogue: 0,0:00:11.14,0:00:12.94,Sentence,,0,0,0,,dan lewat tulang tengkorakmu.
+Dialogue: 0,0:00:13.72,0:00:15.80,Sentence,,0,0,0,,Orang lain hanya mendengar jalur udara.
+Dialogue: 0,0:00:16.30,0:00:17.46,Sentence,,0,0,0,,Kamu mendengar keduanya,
+Dialogue: 0,0:00:17.84,0:00:19.78,Sentence,,0,0,0,,plus lapisan nada rendah dari tulangmu.
+Dialogue: 0,0:00:20.60,0:00:23.52,Sentence,,0,0,0,,Tulang bertindak seperti filter: nada rendah diteruskan,
+Dialogue: 0,0:00:23.86,0:00:24.82,Sentence,,0,0,0,,nada tinggi diredam,
+Dialogue: 0,0:00:25.16,0:00:28.10,Sentence,,0,0,0,,jadi suaramu terdengar lebih dalam dan penuh di kepalamu sendiri.
+Dialogue: 0,0:00:28.92,0:00:30.90,Sentence,,0,0,0,,Rekaman hanya menangkap jalur udara,
+Dialogue: 0,0:00:31.26,0:00:36.06,Sentence,,0,0,0,,jadi suaramu terdengar lebih tinggi dan tipis — padahal itulah suara yang didengar semua orang.
+Dialogue: 0,0:00:36.92,0:00:39.98,Sentence,,0,0,0,,Rasa tidak suka itu punya nama: voice confrontation,
+Dialogue: 0,0:00:40.36,0:00:42.92,Sentence,,0,0,0,,dan sudah diteliti sejak tahun sembilan belas enam puluhan.
+Dialogue: 0,0:00:43.70,0:00:51.80,Sentence,,0,0,0,,Penelitian dua ribu tiga belas menemukan orang menilai suara sendiri lebih menarik saat tidak tahu itu suara mereka — yang mengganggu adalah pengenalannya,
+Dialogue: 0,0:00:52.14,0:00:52.90,Sentence,,0,0,0,,bukan bunyinya.
+Dialogue: 0,0:00:52.90,0:00:56.86,Sentence,,0,0,0,,Jadi, rekamanmu tidak rusak — itu suara aslimu,
+Dialogue: 0,0:00:57.14,0:00:58.78,Sentence,,0,0,0,,tanpa bonus bass dari tengkorakmu.
+Dialogue: 0,0:00:59.24,0:01:00.14,Sentence,,0,0,0,,Eh, kok gitu?
+Dialogue: 0,0:00:57.14,0:01:00.14,CTA,,0,0,0,,Follow untuk fakta lainnya

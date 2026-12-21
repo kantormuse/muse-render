@@ -1,0 +1,30 @@
+[Script Info]
+Title: sentence captions
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sentence,DejaVu Sans,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,4,2,2,60,60,300,1
+Style: CTA,DejaVu Sans,62,&H0000CCFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,5,3,2,60,60,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.72,Sentence,,0,0,0,,Sepuluh menit berendam, jarimu keriput seperti kismis.
+Dialogue: 0,0:00:04.08,0:00:07.00,Sentence,,0,0,0,,Tapi kenapa hanya jari, bukan seluruh tanganmu?
+Dialogue: 0,0:00:07.78,0:00:12.32,Sentence,,0,0,0,,Jawabannya bukan kulit yang menyerap air seperti spons — buktinya,
+Dialogue: 0,0:00:12.66,0:00:16.30,Sentence,,0,0,0,,jari yang sarafnya putus tidak akan berkerut walau direndam berjam-jam.
+Dialogue: 0,0:00:17.06,0:00:21.24,Sentence,,0,0,0,,Air masuk lewat saluran keringat dan mengubah keseimbangan garam di kulit,
+Dialogue: 0,0:00:21.74,0:00:25.16,Sentence,,0,0,0,,lalu sarafmu memerintahkan pembuluh darah di ujung jari menyempit.
+Dialogue: 0,0:00:25.84,0:00:28.60,Sentence,,0,0,0,,Bantalan di bawah kulit kehilangan volume dan mengempis,
+Dialogue: 0,0:00:28.60,0:00:33.66,Sentence,,0,0,0,,sementara kulitnya tidak mengecil — jadi ia terlipat seperti kulit anggur yang mengering.
+Dialogue: 0,0:00:34.28,0:00:39.16,Sentence,,0,0,0,,Para peneliti mengukur aliran darah di jari turun sekitar seperempat saat kerutan itu terbentuk.
+Dialogue: 0,0:00:39.80,0:00:42.84,Sentence,,0,0,0,,Kerutan hanya muncul di kulit tanpa rambut — ujung jari,
+Dialogue: 0,0:00:43.12,0:00:44.76,Sentence,,0,0,0,,telapak tangan, dan telapak kaki.
+Dialogue: 0,0:00:45.48,0:00:51.56,Sentence,,0,0,0,,Diduga ini tapak ban alami: penelitian dua ribu tiga belas menemukan jari berkerut memindahkan benda basah lebih cepat,
+Dialogue: 0,0:00:51.92,0:00:53.64,Sentence,,0,0,0,,meski manfaatnya masih diperdebatkan.
+Dialogue: 0,0:00:53.64,0:00:59.04,Sentence,,0,0,0,,Jadi, kerutan jarimu bukan kulit yang kebanyakan air — itu sarafmu yang sedang bekerja.
+Dialogue: 0,0:00:59.44,0:01:00.08,Sentence,,0,0,0,,Eh, kok gitu?
+Dialogue: 0,0:00:57.08,0:01:00.08,CTA,,0,0,0,,Follow untuk fakta lainnya
